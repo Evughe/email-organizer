@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ── IMPORTANT — never commit these to GitHub ──────────────────
+
+# Generated invoices (contain client financial data)
+invoices/
+
+# App data (contains your business info and invoice records)
+data/
+
+# Any credentials or config with passwords
+config.ini
+secrets.*
+
+# Logs
+*.log
+
